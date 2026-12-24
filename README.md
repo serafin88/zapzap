@@ -1,5 +1,16 @@
 # [ZapZap](https://rtosta.com/zapzap/) – WhatsApp Web Desktop Client
 
+> [!IMPORTANT]
+> **Repository status — inactive**
+>
+> This fork was maintained primarily to support my work on the Czech translation of ZapZap. The translation has been completed and accepted by the upstream project.
+>
+> This fork is no longer actively developed or maintained. It remains available for historical reference.
+>
+> For current releases, bug reports and ongoing development, please visit the [official ZapZap repository](https://github.com/rafatosta/zapzap).
+>
+> Thank you to the upstream developers for their work and for accepting the Czech translation.
+
 ZapZap is an unofficial WhatsApp Web desktop client built with Python, PyQt6 and QtWebEngine. It wraps `https://web.whatsapp.com/` in a desktop application and adds native integration for accounts, notifications, tray behavior, theming and packaging.
 
 ## Why ZapZap?
